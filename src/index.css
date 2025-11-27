@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+.paras {
+  scrollbar-width: none;
+}
+
+.paras::-webkit-scrollbar {
+  display: none;
+}
